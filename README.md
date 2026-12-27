@@ -87,7 +87,10 @@ Currently, I'm focused on strengthening my problem-solving skills and working to
 ## 🏆 Contest Highlights
 
 | Competition / Event                         | Organizer / Platform                       | Team / Category | Achievement       | Date         |
-| :------------------------------------------ | :----------------------------------------- | :-------------- | :---------------- | :----------- |
+| :------------------------------------------ | :----------------------------------------- | :-------------- | :---------------- | :----------- 
+|
+| **ICPC Dhaka Regional 2026**                | IUBAT                                      | BU_Decimals     | 🏅 **64th  Rank** | DEC 19, 2026 
+|
 | **South Zone Programming Contest 2026**     | University of Global Village               | BU_Decimals     | 🏅 **2nd   Rank** | OCT 10, 2026 |
 | **BU Intra University Programming Contest** | University of Barishal                     | Individual      | 🏅 **10 th Rank** | Feb 13, 2026 |
 | **NDUB IUPC 2026**                          | Notre Dame University Bangladesh           | BU_Decimals     | 🎯 **54th Rank**  | May 12, 2026 |
